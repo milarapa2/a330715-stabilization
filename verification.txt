@@ -1,0 +1,3 @@
+Lean (version 4.10.0, x86_64-unknown-linux-gnu, commit c375e19f6b65, Release)
+'Stabilization.stabilization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stabilization.sharp' depends on axioms: [propext, Quot.sound]
