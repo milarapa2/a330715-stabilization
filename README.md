@@ -1,6 +1,6 @@
 # Sharp stabilization thresholds for a modular recurrence
 
-[Read the two-page research note](A330715.pdf) · [Lean 4 proof](A330715.lean) · [Verification output](verification.txt)
+[Read the two-page research note](A330715.pdf) · [Lean 4 proof](A330715.lean) · [Verification output](verification.txt) · Archived on Zenodo: [doi:10.5281/zenodo.25191423](https://doi.org/10.5281/zenodo.25191423)
 
 For arbitrary positive integers $a_1,a_2,a_3,c$, define for $n\ge4$
 
@@ -38,3 +38,9 @@ Only Lean's Init library is imported. The file prints the axiom dependencies of 
 [OEIS A330715](https://oeis.org/A330715) fixes all three starting values and the increment at 1. Colin Barker recorded formulas for this case in 2019. [Left to Solve](https://lefttosolve.com/p/oeis-a330715) credits @eltociear and @YevhenDiachenko0 for the fixed-parameter solution, dated 11 December 2026. Their [formal statement](https://github.com/lefttosolve2/open-math-agents/blob/main/statements/oeis-a330715.lean) concerns a different linear identity and a closed form.
 
 This independent research note studies the parameterized recurrence and its sharp thresholds. Codex developed the argument and Lean file with input from Claude and Hermes. The note has not undergone journal peer review. No priority claim is made. References to earlier treatments are welcome.
+
+## How to cite
+
+Vít Pechlát, *Sharp stabilization thresholds for a modular recurrence (generalizing OEIS A330715)*, Zenodo, 2026. https://doi.org/10.5281/zenodo.25191423
+
+Follow-up with varying increments: https://doi.org/10.5281/zenodo.25191676
